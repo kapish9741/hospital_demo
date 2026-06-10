@@ -151,6 +151,38 @@ export default function Home() {
           )}
         </AnimatePresence>
 
+        {/* Center Text Block (Headline, Subtitle, Find Hospital Button) */}
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto my-auto relative z-20 mt-20">
+          <motion.h1 
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-[1.1] mb-6 drop-shadow-sm"
+          >
+            Discover Hospitals, Access Care, &<br />Find Trusted Services Nearby
+          </motion.h1>
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="text-white/80 text-sm sm:text-base max-w-2xl mx-auto mb-8 leading-relaxed drop-shadow-sm"
+          >
+            Search trusted hospitals for top-notch care and easy appointments<br />and find the best medical care near you in seconds!
+          </motion.p>
+          <motion.button 
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.4, delay: 0.2 }}
+            onClick={() => document.getElementById("facilities")?.scrollIntoView({ behavior: "smooth" })}
+            className="bg-white text-slate-950 font-bold px-6 py-3 rounded-full flex items-center gap-3 hover:scale-102 active:scale-95 transition shadow-lg group mx-auto"
+          >
+            <span>Find Hospital</span>
+            <span className="bg-slate-950 text-white rounded-full p-1">
+              <ArrowUpRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+            </span>
+          </motion.button>
+        </div>
+
       </section>
 
 
