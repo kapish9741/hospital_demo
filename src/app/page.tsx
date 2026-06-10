@@ -151,6 +151,24 @@ export default function Home() {
           )}
         </AnimatePresence>
 
+        {/* Doctor Group (Top Left Floating) */}
+        <div className="absolute top-28 left-8 z-20 hidden lg:flex flex-col gap-3 max-w-[200px] text-left">
+          <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-full p-1 flex -space-x-2 w-fit">
+            <div className="h-8 w-8 rounded-full overflow-hidden border border-white/80">
+              <Image src="/doctor_avatar.png" alt="" width={32} height={32} className="object-cover" />
+            </div>
+            <div className="h-8 w-8 rounded-full overflow-hidden border border-white/80">
+              <Image src="/doctor_avatar.png" alt="" width={32} height={32} className="object-cover" />
+            </div>
+            <div className="h-8 w-8 rounded-full overflow-hidden border border-white/80">
+              <Image src="/doctor_avatar.png" alt="" width={32} height={32} className="object-cover" />
+            </div>
+          </div>
+          <p className="text-[11px] leading-relaxed text-white/90 font-medium">
+            We're committed to delivering a high-quality experience in a welcoming and supportive atmosphere.
+          </p>
+        </div>
+
         {/* Center Text Block (Headline, Subtitle, Find Hospital Button) */}
         <div className="flex flex-col items-center text-center max-w-4xl mx-auto my-auto relative z-20 mt-20">
           <motion.h1 
@@ -181,6 +199,59 @@ export default function Home() {
               <ArrowUpRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </span>
           </motion.button>
+        </div>
+
+        {/* Bottom Left: Satisfied Clients Card */}
+        <div className="absolute bottom-6 left-8 z-20 hidden lg:block text-left">
+          <div className="bg-white rounded-3xl p-4 shadow-lg flex flex-col gap-3 max-w-[240px]">
+            <div className="bg-slate-50 border border-slate-100 rounded-full px-3 py-1 flex items-center gap-2 w-fit">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="text-[9px] font-bold text-slate-700 tracking-tight">25K+ SATISFIED CLIENT WITH US</span>
+            </div>
+            <div className="flex -space-x-2 pl-1">
+              {[1, 2, 3, 4, 5].map((i) => (
+                <div key={i} className="h-8 w-8 rounded-full overflow-hidden border-2 border-white bg-slate-200 shadow-sm">
+                  <Image src="/doctor_avatar.png" alt="" width={32} height={32} className="object-cover" />
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Middle Right: Stacked Social Badges */}
+        <div className="absolute right-8 top-1/2 -translate-y-1/2 z-20 hidden lg:flex flex-col gap-2 items-end">
+          {["instagram", "Twitter", "Facebook"].map((social) => (
+            <a 
+              key={social}
+              href="#" 
+              className="bg-white hover:bg-slate-50 text-slate-900 px-4 py-1.5 rounded-full text-xs font-semibold shadow-md transition whitespace-nowrap active:scale-95"
+            >
+              {social}
+            </a>
+          ))}
+        </div>
+
+        {/* Bottom Right: Get the App Pill */}
+        <div className="absolute bottom-6 right-8 z-20 hidden lg:block">
+          <div className="bg-white rounded-full px-5 py-2 flex items-center gap-4 shadow-lg border border-slate-100">
+            <span className="text-xs font-semibold text-slate-900">Get the app</span>
+            <div className="flex items-center gap-2">
+              {/* Apple icon */}
+              <svg className="h-4 w-4 fill-slate-900" viewBox="0 0 24 24">
+                <path d="M18.71,19.5C17.88,20.74,17,21.95,15.66,22c-1.34,0-1.77-.82-3.3-.82s-2,.8-3.3.82c-1.34,0-2.31-1.3-3.14-2.5C4.25,17,2.94,12.45,4.7,9.39c.87-1.52,2.43-2.48,4.12-2.51,1.28,0,2.5,1,3.29,1s1.78-.9,3.29-1a4.28,4.28,0,0,1,3.37,1.8A4.18,4.18,0,0,0,16.27,13a4.2,4.2,0,0,0,2.73,3.9A11.75,11.75,0,0,1,18.71,19.5M15.9,5.8a4.13,4.13,0,0,0,1-3A4.27,4.27,0,0,0,14,3.8,4.12,4.12,0,0,0,13,6.8a3.83,3.83,0,0,0,2.9-1" />
+              </svg>
+              {/* Google Play icon */}
+              <svg className="h-4 w-4 fill-slate-900" viewBox="0 0 24 24">
+                <path d="M3,5.27V18.73L16.55,12L3,5.27M17.87,11.33L19.5,12.15L17.87,12.97L16.55,12L17.87,11.33M3,3.5C3,3.17,3.15,3,3.45,3.15L21.45,11.35C21.75,11.5,21.75,11.85,21.45,12L3.45,20.2C3.15,20.35,3,20.17,3,19.85V3.5Z" />
+              </svg>
+              {/* Download Circle */}
+              <span className="bg-slate-950 text-white rounded-full p-1.5">
+                <svg className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="3">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+              </span>
+            </div>
+          </div>
         </div>
 
       </section>
