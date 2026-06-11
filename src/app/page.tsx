@@ -257,6 +257,39 @@ export default function Home() {
       </section>
 
 
+      {/* 3. Explore Options (Let's Grow Up) Section */}
+      <section id="about" className="max-w-7xl mx-auto px-4 md:px-6 py-16">
+        <div className="text-center mb-12">
+          <span className="text-xs font-bold tracking-widest text-sky-600 uppercase bg-sky-50 px-3 py-1.5 rounded-full">Let's Grow Up</span>
+          <h2 className="text-3xl sm:text-4xl font-bold text-slate-950 mt-4 max-w-xl mx-auto leading-tight">
+            Explore Options, About Websual, Your Health, Our Priority
+          </h2>
+        </div>
+
+        {/* Three Columns Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+          
+          {/* Left Column: About Information */}
+          <div className="md:col-span-4 bg-white border border-slate-100/80 rounded-3xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition duration-300">
+            <div>
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">About Us</span>
+              <h3 className="text-xl font-bold text-slate-950 mt-4 mb-6 leading-snug">
+                Websual is a trusted platform connecting patients with top hospitals across the country.
+              </h3>
+            </div>
+            <button 
+              onClick={handleBooking}
+              className="bg-slate-950 hover:bg-slate-900 text-white rounded-full py-3 px-6 text-sm font-semibold flex items-center justify-between group transition active:scale-98 w-full mt-8"
+            >
+              <span>Learn More</span>
+              <ArrowUpRight className="h-4 w-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+
     </div>
   </div>
   );
