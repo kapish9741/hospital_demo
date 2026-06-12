@@ -356,6 +356,96 @@ export default function Home() {
       {/* 4. Discover Excellence Section */}
       <section id="services" className="max-w-7xl mx-auto px-4 md:px-6 py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         
+        {/* Left Side: Cards Layout */}
+        <div className="lg:col-span-8 grid grid-cols-1 md:grid-cols-12 gap-6">
+          
+          {/* Tabs Filter Badges */}
+          <div className="md:col-span-12 flex flex-wrap gap-2">
+            <div className="p-2 bg-sky-100 rounded-full text-sky-600">
+              <Sun className="h-4 w-4" />
+            </div>
+            {["Clinic", "Pharmacy", "Hospital"].map((tab) => (
+              <button
+                key={tab}
+                onClick={() => setActiveTab(tab)}
+                className={`px-5 py-2 rounded-full text-xs font-semibold shadow-sm transition ${
+                  activeTab === tab 
+                    ? "bg-slate-950 text-white" 
+                    : "bg-white text-slate-700 hover:bg-slate-50"
+                }`}
+              >
+                {tab}
+              </button>
+            ))}
+          </div>
+
+          {/* Left Main Card (Comfortable Rooms) */}
+          <div className="md:col-span-7 bg-sky-100/60 border border-sky-200/40 rounded-3xl p-6 flex flex-col justify-between min-h-[380px] shadow-sm">
+            <div className="rounded-2xl overflow-hidden relative aspect-[1.6/1] mb-6 shadow-sm">
+              <Image 
+                src="/hospital_facade_1.png" 
+                alt="Clinic Facility" 
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div>
+              <h4 className="text-lg font-bold text-slate-950 mb-2">Comfortable rooms with excellent care</h4>
+              <p className="text-slate-600 text-xs leading-normal mb-6">
+                Multi-disciplinary medical clinics with space delivery system and a group of doctors with experience.
+              </p>
+              
+              <div className="flex items-center justify-between">
+                <button 
+                  onClick={handleBooking}
+                  className="bg-white hover:bg-slate-50 text-slate-900 border border-slate-200 text-xs font-semibold rounded-full px-5 py-2.5 flex items-center gap-1 shadow-sm active:scale-95 transition"
+                >
+                  <span>See Details</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </button>
+
+                {/* Arrow pair */}
+                <div className="flex items-center gap-1.5">
+                  <button className="h-7 w-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-white transition">
+                    <ArrowLeft className="h-3.5 w-3.5" />
+                  </button>
+                  <button className="h-7 w-7 rounded-full bg-slate-950 text-white flex items-center justify-center hover:bg-slate-900 transition">
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Smaller Card (Comprehensive Services) */}
+          <div className="md:col-span-5 bg-white border border-slate-100 rounded-3xl p-6 flex flex-col justify-between min-h-[380px] shadow-sm hover:shadow-md transition">
+            <div className="flex justify-between items-start mb-4">
+              <div className="p-3 bg-sky-50 rounded-2xl text-sky-500">
+                <Sun className="h-5 w-5" />
+              </div>
+              <button className="h-9 w-9 rounded-full bg-slate-950 text-white flex items-center justify-center hover:bg-slate-900 transition">
+                <ArrowLeft className="h-4 w-4" />
+              </button>
+            </div>
+            
+            <div>
+              <p className="text-slate-700 text-xs leading-relaxed font-semibold mb-6">
+                Our top-tier medical facilities offer a comprehensive range of services, including advanced diagnostics, specialized treatment centers, and 24/7 emergency care.
+              </p>
+              
+              <div className="rounded-2xl overflow-hidden relative aspect-[1.3/1] shadow-sm">
+                <Image 
+                  src="/hospital_facade_2.png" 
+                  alt="Specialized Facility" 
+                  fill
+                  className="object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+        </div>
+
         {/* Right Side: Headline */}
         <div className="lg:col-span-4 lg:pl-6">
           <span className="text-xs font-bold tracking-widest text-sky-600 uppercase bg-sky-50 px-3 py-1.5 rounded-full">Excellence</span>
