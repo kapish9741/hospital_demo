@@ -353,6 +353,20 @@ export default function Home() {
       </section>
 
 
+      {/* 4. Discover Excellence Section */}
+      <section id="services" className="max-w-7xl mx-auto px-4 md:px-6 py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        {/* Right Side: Headline */}
+        <div className="lg:col-span-4 lg:pl-6">
+          <span className="text-xs font-bold tracking-widest text-sky-600 uppercase bg-sky-50 px-3 py-1.5 rounded-full">Excellence</span>
+          <h3 className="text-4xl font-bold tracking-tight text-slate-950 mt-4 leading-[1.15]">
+            Discover Excellence Featured Hospitals You Can Trust.
+          </h3>
+        </div>
+
+      </section>
+
+
     </div>
   </div>
   );
