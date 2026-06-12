@@ -286,6 +286,69 @@ export default function Home() {
             </button>
           </div>
 
+          {/* Middle Column: Building Card (Overlay Design) */}
+          <div className="md:col-span-4 rounded-3xl overflow-hidden relative min-h-[320px] shadow-sm group hover:shadow-md transition duration-300">
+            <Image 
+              src="/hospital_facade_1.png" 
+              alt="Medical Center" 
+              fill
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            {/* Dark bottom gradient overlay */}
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/20 to-transparent" />
+            
+            {/* Top Pin Badge */}
+            <div className="absolute top-4 left-4 bg-white/80 backdrop-blur-md rounded-full px-3 py-1.5 flex items-center gap-1 text-[11px] font-semibold text-slate-800 shadow-sm">
+              <MapPin className="h-3 w-3 text-red-500" />
+              <span>NYC, United States</span>
+            </div>
+
+            {/* Bottom Content */}
+            <div className="absolute bottom-6 left-6 right-6">
+              <span className="text-[11px] font-bold text-sky-400 uppercase tracking-widest">Featured Area</span>
+              <p className="text-white font-semibold mt-1.5 leading-snug">
+                A versatile facility offering a wide range of medical services.
+              </p>
+            </div>
+
+            {/* Float Bottom Right Search Icon */}
+            <div className="absolute bottom-4 right-4 h-9 w-9 rounded-full bg-white flex items-center justify-center text-slate-800 shadow-md">
+              <Search className="h-4 w-4" />
+            </div>
+          </div>
+
+          {/* Right Column: Building Card (Text below layout) */}
+          <div className="md:col-span-4 bg-white border border-slate-100/80 rounded-3xl p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition duration-300">
+            <div className="rounded-2xl overflow-hidden relative aspect-[1.4/1] mb-6">
+              <Image 
+                src="/hospital_facade_2.png" 
+                alt="Clinic Facility" 
+                fill
+                className="object-cover"
+              />
+              <div className="absolute top-3 left-3 bg-white/85 backdrop-blur-md rounded-full px-2.5 py-1 flex items-center gap-1 text-[10px] font-semibold text-slate-800 shadow-sm">
+                <MapPin className="h-3 w-3 text-red-500" />
+                <span>NYC, United States</span>
+              </div>
+            </div>
+
+            <div>
+              <p className="text-slate-600 text-sm leading-relaxed mb-6">
+                Explore the best place for healing, care, and recovery where compassionate medical excellence meets healthcare.
+              </p>
+              
+              {/* Pagination Arrows */}
+              <div className="flex items-center gap-2">
+                <button className="h-8 w-8 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-50 transition active:scale-95">
+                  <ArrowLeft className="h-4 w-4" />
+                </button>
+                <button className="h-8 w-8 rounded-full bg-slate-950 text-white flex items-center justify-center hover:bg-slate-900 transition active:scale-95">
+                  <ArrowRight className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
 
