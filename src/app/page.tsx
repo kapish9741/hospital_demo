@@ -592,6 +592,39 @@ export default function Home() {
       </section>
 
 
+      {/* 6. Nearby Hospitals Section */}
+      <section className="max-w-7xl mx-auto px-4 md:px-6 py-16">
+        <div className="text-center max-w-2xl mx-auto mb-16">
+          <span className="text-xs font-bold tracking-widest text-sky-600 uppercase bg-sky-50 px-3 py-1.5 rounded-full">Explore Hospital</span>
+          <h2 className="text-3xl sm:text-4xl font-bold text-slate-950 mt-4 mb-4">
+            Nearby Hospitals here, Trusted Care Made Easy, Explore!
+          </h2>
+          <p className="text-slate-500 text-sm leading-relaxed mb-6">
+            Find top-tier hospitals around you with ease and access key healthcare services tailored to your needs.
+          </p>
+          <button 
+            onClick={handleBooking}
+            className="bg-slate-950 text-white rounded-full px-6 py-3 font-semibold text-xs flex items-center gap-1.5 hover:bg-slate-900 transition mx-auto group active:scale-95 shadow-sm"
+          >
+            <span>Get started</span>
+            <ArrowUpRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          </button>
+          <p className="text-[10px] text-slate-400 mt-2 font-medium">Search is updated in real time.</p>
+        </div>
+
+        {/* Grayscale partner logos */}
+        <div className="flex flex-wrap items-center justify-center gap-8 md:gap-16 opacity-45 grayscale mb-20">
+          <div className="text-sm font-bold tracking-wider">Dropbox</div>
+          <div className="text-sm font-bold tracking-wider">Oculus</div>
+          <div className="text-sm font-bold tracking-wider">airbnb</div>
+          <div className="text-sm font-bold tracking-wider">amazon</div>
+          <div className="text-sm font-bold tracking-wider">Google</div>
+          <div className="text-sm font-bold tracking-wider">Figma</div>
+        </div>
+
+      </section>
+
+
     </div>
   </div>
   );
