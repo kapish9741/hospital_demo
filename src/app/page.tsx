@@ -457,6 +457,52 @@ export default function Home() {
       </section>
 
 
+      {/* 5. Explore Our Facilities Section */}
+      <section id="facilities" className="max-w-7xl mx-auto px-4 md:px-6 py-12">
+        <div className="bg-slate-100/70 border border-slate-200/30 rounded-[3rem] p-6 md:p-12 shadow-sm">
+          
+          {/* Header Row */}
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-12">
+            <div>
+              <span className="text-xs font-bold tracking-widest text-sky-600 uppercase bg-white px-3 py-1.5 rounded-full shadow-sm">Facilities</span>
+              <h2 className="text-3xl font-bold text-slate-950 mt-4">Explore Our Facilities</h2>
+            </div>
+            <div className="flex items-center gap-3 w-full md:w-auto">
+              <div className="bg-white rounded-full px-4 py-2 flex items-center gap-2 border border-slate-200 shadow-sm flex-1 md:flex-none">
+                <Search className="h-4 w-4 text-slate-400" />
+                <input 
+                  type="text" 
+                  placeholder="Search here..." 
+                  className="bg-transparent border-none outline-none text-xs text-slate-700 w-full md:w-48 placeholder:text-slate-400"
+                />
+              </div>
+              <button className="bg-slate-950 hover:bg-slate-900 text-white rounded-full text-xs font-semibold px-5 py-2.5 flex items-center gap-1.5 shadow-sm active:scale-95 transition">
+                <span>View All</span>
+                <ChevronRight className="h-3.5 w-3.5" />
+              </button>
+            </div>
+          </div>
+
+          {/* Footer of Facilities card */}
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6 mt-12 border-t border-slate-200/50 pt-8">
+            <div className="flex items-center gap-2">
+              <button className="h-9 w-9 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-600 hover:bg-slate-50 shadow-sm active:scale-95 transition">
+                <ArrowLeft className="h-4 w-4" />
+              </button>
+              <button className="h-9 w-9 rounded-full bg-slate-950 text-white flex items-center justify-center hover:bg-slate-900 shadow-sm active:scale-95 transition">
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            </div>
+            
+            <p className="text-slate-500 text-xs text-center md:text-right max-w-md leading-relaxed">
+              Book an appointment for personalized consultations, specialized treatments, or routine checkups, and take a step towards better health.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+
     </div>
   </div>
   );
