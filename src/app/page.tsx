@@ -483,6 +483,95 @@ export default function Home() {
             </div>
           </div>
 
+          {/* 4 Cards Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            {/* Card 1: Emergency Care */}
+            <div className="rounded-3xl overflow-hidden relative aspect-[0.75/1] shadow-sm group">
+              <Image 
+                src="/emergency_care.png" 
+                alt="Emergency Care" 
+                fill
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/25 to-transparent" />
+              <div className="absolute top-4 left-4 bg-sky-500 text-white text-[9px] font-bold uppercase tracking-wider px-2.5 py-1.5 rounded-full shadow-sm">
+                Emergency Care
+              </div>
+              <div className="absolute bottom-6 left-6 right-6">
+                <h4 className="text-white font-semibold text-sm leading-snug">
+                  Emergency Care: 24/7 ambulance
+                </h4>
+              </div>
+            </div>
+
+            {/* Card 2: Specialized Care */}
+            <div className="rounded-3xl overflow-hidden relative aspect-[0.75/1] shadow-sm group">
+              <Image 
+                src="/medical_testing.png" 
+                alt="Specialized Care" 
+                fill
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/25 to-transparent" />
+              <div className="absolute top-4 left-4 bg-sky-500 text-white text-[9px] font-bold uppercase tracking-wider px-2.5 py-1.5 rounded-full shadow-sm">
+                Outpatient Care
+              </div>
+              <div className="absolute bottom-6 left-6 right-6">
+                <h4 className="text-white font-semibold text-sm leading-snug">
+                  Comfortable rooms with excellent care
+                </h4>
+              </div>
+            </div>
+
+            {/* Card 3: Inpatient Services */}
+            <div className="rounded-3xl overflow-hidden relative aspect-[0.75/1] shadow-sm group">
+              <Image 
+                src="/inpatient_room.png" 
+                alt="Inpatient Services" 
+                fill
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/25 to-transparent" />
+              <div className="absolute top-4 left-4 bg-slate-700/80 text-white text-[9px] font-bold uppercase tracking-wider px-2.5 py-1.5 rounded-full shadow-sm">
+                Inpatient Services
+              </div>
+              <div className="absolute bottom-6 left-6 right-6">
+                <span className="text-[10px] font-bold text-sky-400 flex items-center gap-1 mb-1">
+                  <Play className="h-3 w-3 fill-sky-400" /> View Tour
+                </span>
+                <h4 className="text-white font-semibold text-sm leading-snug">
+                  Advanced medical testing and imaging
+                </h4>
+              </div>
+              
+              {/* Expand/Play icon float top right */}
+              <div className="absolute bottom-6 right-6 h-8 w-8 rounded-full bg-white/20 backdrop-blur-md border border-white/20 flex items-center justify-center text-white shadow-md">
+                <Maximize2 className="h-3.5 w-3.5" />
+              </div>
+            </div>
+
+            {/* Card 4: Pharmacy */}
+            <div className="rounded-3xl overflow-hidden relative aspect-[0.75/1] shadow-sm group">
+              <Image 
+                src="/pharmacy_facade.png" 
+                alt="Pharmacy Store" 
+                fill
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/25 to-transparent" />
+              <div className="absolute top-4 left-4 bg-slate-700/80 text-white text-[9px] font-bold uppercase tracking-wider px-2.5 py-1.5 rounded-full shadow-sm">
+                Pharmacy & Care
+              </div>
+              <div className="absolute bottom-6 left-6 right-6">
+                <h4 className="text-white font-semibold text-sm leading-snug">
+                  On-site pharmacy with prescription options
+                </h4>
+              </div>
+            </div>
+
+          </div>
+
           {/* Footer of Facilities card */}
           <div className="flex flex-col md:flex-row items-center justify-between gap-6 mt-12 border-t border-slate-200/50 pt-8">
             <div className="flex items-center gap-2">
