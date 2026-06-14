@@ -622,6 +622,45 @@ export default function Home() {
           <div className="text-sm font-bold tracking-wider">Figma</div>
         </div>
 
+        {/* Collage/Grid of Hospital Photos with Affiliate CTA */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-center">
+          
+          {/* Hospital Image 1 */}
+          <div className="rounded-2xl overflow-hidden relative aspect-square shadow-sm">
+            <Image src="/hospital_facade_1.png" alt="" fill className="object-cover" />
+          </div>
+
+          {/* Hospital Image 2 */}
+          <div className="rounded-2xl overflow-hidden relative aspect-square shadow-sm lg:-translate-y-6 hidden sm:block">
+            <Image src="/hospital_facade_2.png" alt="" fill className="object-cover" />
+          </div>
+
+          {/* Center Black CTA Card */}
+          <div className="bg-slate-950 text-white rounded-2xl p-6 aspect-square flex flex-col justify-between shadow-md lg:-translate-y-2">
+            <span className="text-[10px] font-bold text-sky-400 uppercase tracking-widest">Community</span>
+            <div>
+              <h4 className="font-bold text-lg leading-tight mb-2">Join our community of affiliates.</h4>
+              <p className="text-slate-400 text-xs select-all hover:underline">support@websual.com</p>
+            </div>
+            <button 
+              onClick={() => alert("Redirecting to Affiliate Form...")}
+              className="bg-white text-slate-950 h-8 w-8 rounded-full flex items-center justify-center hover:scale-105 active:scale-95 transition"
+            >
+              <ArrowUpRight className="h-4 w-4" />
+            </button>
+          </div>
+
+          {/* Hospital Image 4 */}
+          <div className="rounded-2xl overflow-hidden relative aspect-square shadow-sm lg:-translate-y-6 hidden lg:block">
+            <Image src="/hospital_facade_1.png" alt="" fill className="object-cover" />
+          </div>
+
+          {/* Hospital Image 5 */}
+          <div className="rounded-2xl overflow-hidden relative aspect-square shadow-sm hidden lg:block">
+            <Image src="/hospital_facade_2.png" alt="" fill className="object-cover" />
+          </div>
+
+        </div>
       </section>
 
 
