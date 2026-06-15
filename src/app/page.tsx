@@ -664,6 +664,75 @@ export default function Home() {
       </section>
 
 
+      {/* 7. Testimonial Section */}
+      <section id="doctors" className="max-w-7xl mx-auto px-4 md:px-6 py-20 relative overflow-hidden flex flex-col items-center">
+        
+        {/* Subtle background circles for testimonials */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] border border-dashed border-slate-200/80 rounded-full -z-10 flex items-center justify-center">
+          <div className="w-[450px] h-[450px] border border-dashed border-slate-200/50 rounded-full flex items-center justify-center">
+            <div className="w-[300px] h-[300px] border border-dashed border-slate-200/30 rounded-full" />
+          </div>
+        </div>
+
+        {/* Small floating hospital thumbnails around the circles */}
+        <div className="absolute top-12 left-12 md:left-24 h-16 w-16 rounded-2xl overflow-hidden border border-white shadow-md hidden sm:block">
+          <Image src="/hospital_facade_1.png" alt="" fill className="object-cover" />
+        </div>
+        <div className="absolute bottom-12 right-12 md:right-24 h-20 w-20 rounded-2xl overflow-hidden border border-white shadow-md hidden sm:block">
+          <Image src="/hospital_facade_2.png" alt="" fill className="object-cover" />
+        </div>
+
+        <div className="text-center max-w-3xl z-10">
+          <span className="text-xs font-bold tracking-widest text-sky-600 uppercase bg-sky-50 px-3 py-1.5 rounded-full">Testimonials</span>
+          
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={testimonialIndex}
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.95 }}
+              transition={{ duration: 0.4 }}
+              className="mt-8"
+            >
+              <span className="text-4xl text-sky-400 block font-serif">“</span>
+              <p className="text-slate-800 text-lg sm:text-2xl font-semibold tracking-normal leading-relaxed mb-8 px-4">
+                {testimonials[testimonialIndex].quote}
+              </p>
+              
+              <div className="flex items-center justify-center gap-3">
+                <div className="h-10 w-10 rounded-full overflow-hidden border border-slate-200 shadow-sm bg-slate-100">
+                  <Image 
+                    src={testimonials[testimonialIndex].image} 
+                    alt={testimonials[testimonialIndex].author} 
+                    width={40} 
+                    height={40}
+                    className="object-cover"
+                  />
+                </div>
+                <div className="text-left">
+                  <h4 className="text-sm font-bold text-slate-900">{testimonials[testimonialIndex].author}</h4>
+                  <p className="text-[11px] text-slate-500 font-medium">{testimonials[testimonialIndex].role}</p>
+                </div>
+              </div>
+            </motion.div>
+          </AnimatePresence>
+
+          {/* Sliders Dots Indicators */}
+          <div className="flex items-center justify-center gap-2 mt-8">
+            {testimonials.map((_, idx) => (
+              <button 
+                key={idx}
+                onClick={() => setTestimonialIndex(idx)}
+                className={`h-1.5 rounded-full transition-all duration-300 ${
+                  testimonialIndex === idx ? "w-6 bg-slate-900" : "w-1.5 bg-slate-300"
+                }`}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+
     </div>
   </div>
   );
