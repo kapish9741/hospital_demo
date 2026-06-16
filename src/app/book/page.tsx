@@ -251,6 +251,43 @@ export default function BookAppointment() {
                   </div>
                 </div>
 
+                {/* Section 2: Clinical Details */}
+                <div className="bg-slate-50/50 border border-slate-100 rounded-3xl p-6 flex flex-col gap-6">
+                  <h2 className="text-sm font-bold text-slate-800 tracking-wide uppercase border-b border-slate-100 pb-2">
+                    2. Location & Specialty
+                  </h2>
+                  
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {/* Hospital Branch */}
+                    <div className="flex flex-col gap-2">
+                      <label className="text-xs font-semibold text-slate-700">Hospital Branch *</label>
+                      <select
+                        value={selectedBranch}
+                        onChange={(e) => setSelectedBranch(e.target.value)}
+                        className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500 transition"
+                      >
+                        {branches.map((b) => (
+                          <option key={b} value={b}>{b}</option>
+                        ))}
+                      </select>
+                    </div>
+
+                    {/* Doctor Specialty */}
+                    <div className="flex flex-col gap-2">
+                      <label className="text-xs font-semibold text-slate-700">Doctor Specialty *</label>
+                      <select
+                        value={selectedSpecialty}
+                        onChange={(e) => setSelectedSpecialty(e.target.value)}
+                        className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500 transition"
+                      >
+                        {specialties.map((s) => (
+                          <option key={s} value={s}>{s}</option>
+                        ))}
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
                 {/* Submit Button */}
                 <button
                   type="submit"
