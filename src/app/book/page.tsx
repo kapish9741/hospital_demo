@@ -344,6 +344,42 @@ export default function BookAppointment() {
                       </div>
                     </div>
 
+                    {/* Time Slot Picker */}
+                    <div className="lg:col-span-5 flex flex-col gap-4">
+                      <div className="flex items-center gap-2 text-slate-800 font-bold text-sm">
+                        <Clock className="h-4 w-4 text-sky-500" />
+                        <span>Select Time Slot</span>
+                      </div>
+                      
+                      <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3">
+                        {timeSlots.map((time) => {
+                          const isSelected = selectedTime === time;
+                          return (
+                            <button
+                              key={time}
+                              type="button"
+                              onClick={() => setSelectedTime(time)}
+                              className={`py-3 px-4 rounded-xl text-xs font-bold border text-center transition active:scale-95 ${
+                                isSelected
+                                  ? "bg-slate-950 text-white border-slate-950 shadow-sm"
+                                  : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
+                              }`}
+                            >
+                              {time}
+                            </button>
+                          );
+                        })}
+                      </div>
+                      
+                      {selectedDay && selectedTime && (
+                        <div className="bg-sky-50/50 border border-sky-100/60 rounded-2xl p-4 mt-2">
+                          <p className="text-[11px] font-semibold text-sky-800 leading-relaxed">
+                            Selected schedule: <br />
+                            <span className="font-bold text-sky-950">Monday, June {selectedDay}, 2026 at {selectedTime}</span>
+                          </p>
+                        </div>
+                      )}
+                    </div>
                   </div>
                 </div>
 
