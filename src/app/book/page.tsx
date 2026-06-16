@@ -288,6 +288,65 @@ export default function BookAppointment() {
                   </div>
                 </div>
 
+                {/* Section 3: Date & Time Booking (Shadcn Calendar design) */}
+                <div className="bg-slate-50/50 border border-slate-100 rounded-3xl p-6 flex flex-col gap-6">
+                  <h2 className="text-sm font-bold text-slate-800 tracking-wide uppercase border-b border-slate-100 pb-2">
+                    3. Date & Time Selection
+                  </h2>
+
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    
+                    {/* Calendar (Shadcn UI Theme style) */}
+                    <div className="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+                      <div className="flex items-center justify-between mb-4 border-b border-slate-50 pb-2">
+                        <span className="text-sm font-bold text-slate-800">June 2026</span>
+                        <div className="flex gap-1">
+                          <button type="button" className="p-1 hover:bg-slate-100 rounded-lg text-slate-400">
+                            <ChevronLeft className="h-4 w-4" />
+                          </button>
+                          <button type="button" className="p-1 hover:bg-slate-100 rounded-lg text-slate-400">
+                            <ChevronRight className="h-4 w-4" />
+                          </button>
+                        </div>
+                      </div>
+
+                      {/* Weekday labels */}
+                      <div className="grid grid-cols-7 gap-1 text-center mb-2">
+                        {["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"].map((day) => (
+                          <span key={day} className="text-[11px] font-semibold text-slate-400 uppercase py-1">
+                            {day}
+                          </span>
+                        ))}
+                      </div>
+
+                      {/* Day Grid */}
+                      <div className="grid grid-cols-7 gap-1">
+                        {allGridDays.map((day, idx) => {
+                          if (day === null) {
+                            return <div key={`empty-${idx}`} className="aspect-square" />;
+                          }
+                          const isSelected = selectedDay === day;
+                          return (
+                            <button
+                              key={`day-${day}`}
+                              type="button"
+                              onClick={() => setSelectedDay(day)}
+                              className={`aspect-square rounded-full text-xs font-semibold flex items-center justify-center transition active:scale-90 ${
+                                isSelected
+                                  ? "bg-slate-950 text-white shadow-sm"
+                                  : "text-slate-700 hover:bg-slate-100"
+                              }`}
+                            >
+                              {day}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
                 {/* Submit Button */}
                 <button
                   type="submit"
